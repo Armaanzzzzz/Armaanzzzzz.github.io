@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortnite Status & Incident Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+    <header>
+        <h1>Fortnite Server Status</h1>
+        <p>Live overzicht van onze servers en huidige storingen</p>
+        <nav>
+            <a href="#status">Status Overzicht</a>
+            <a href="#incident">Incident & Logs</a>
+            <a href="#hardware">Infrastructuur</a>
+            <a href="#melden">Storing Melden</a>
+        </nav>
+    </header>
+
+    <main>
+   
+        <section id="status">
+            <h2>1. Actuele Server Status</h2>
+            
+            <div class="status-grid">
+                <article class="service-card">
+                    <h3>Login & Authenticatie</h3>
+                    <p class="tech-code">Server: EU-AUTH-01 | Ping: 14ms</p>
+                    <span class="badge online">Online</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Matchmaking EU-West</h3>
+                    <p class="tech-code">Foutcode: HTTP 503 | Ping: 185ms</p>
+                    <span class="badge offline">Offline (Storing)</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Matchmaking EU-North</h3>
+                    <p class="tech-code">Server: EU-N-04 | Ping: 42ms</p>
+                    <span class="badge maintenance">Vertraging</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Dedicated Game Servers</h3>
+                    <p class="tech-code">IP: 192.168.10.45 | Ping: 21ms</p>
+                    <span class="badge online">Online</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Voice Chat (In-Game)</h3>
+                    <p class="tech-code">Server: VOIP-EU-2 | Ping: 19ms</p>
+                    <span class="badge online">Online</span>
+                </article>
+
+                <article class="service-card">
+                    <h3>Item Shop & Locker</h3>
+                    <p class="tech-code">API: SHOP-V3 | Ping: 65ms</p>
+                    <span class="badge maintenance">Onderhoud</span>
+                </article>
+            </div>
+        </section>
+
+     
+        <section id="incident">
+            <h2>2. Incident Aanpak & Systeem-logs</h2>
+            
+            <div class="incident-box">
+                <h3>Stappenplan oplossing (Matchmaking EU-West)</h3>
+                <ol class="stappenplan">
+                    <li>Foutmeldingen en serverbelasting geanalyseerd.</li>
+                    <li>Spelersverkeer tijdelijk omgeleid naar backup-servers in EU-North.</li>
+                    <li>Matchmaking-database opnieuw opgestart.</li>
+                    <li>Stabiliteit en ping-tijden actief monitoren.</li>
+                </ol>
+            </div>
+
+            <div class="incident-box">
+                <h3>Recente Systeem-logs</h3>
+                <ul class="log-lijst">
+                    <li><span class="tijd">[14:35]</span> <strong>EU-West:</strong> Database herstart succesvol afgerond.</li>
+                    <li><span class="tijd">[14:22]</span> <strong>EU-North:</strong> Verhoogde drukte door omleidingen (Ping: 42ms).</li>
+                    <li><span class="tijd">[14:15]</span> <strong>Beheerteam:</strong> Onderzoek gestart naar HTTP 503 fouten.</li>
+                    <li><span class="tijd">[14:12]</span> <strong>EU-West:</strong> Hoge ping en verbindingsfouten gedetecteerd.</li>
+                    <li><span class="tijd">[13:50]</span> <strong>Item Shop:</strong> Gepland onderhoud gestart voor nieuwe skins.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="hardware">
+            <h2>3. Onze Hardware & Infrastructuur</h2>
+            <p>Hierop draait ons wereldwijde gaming netwerk:</p>
+            
+            <div class="hardware-grid">
+                <article class="server-card">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400" alt="Datacenter Server Racks">
+                    <h3>Datacenter Frankfurt</h3>
+                    <p>Hoofdlocatie voor alle EU-West game servers.</p>
+                </article>
+
+                <article class="server-card">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400" alt="Netwerk Switches en Kabels">
+                    <h3>Glasvezel Switches</h3>
+                    <p>Zorgt voor een lage ping onder de 20ms.</p>
+                </article>
+
+                <article class="server-card">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400" alt="Server Processor Hardware">
+                    <h3>Anti-Cheat Clusters</h3>
+                    <p>Snelle processoren die valsspelers direct blokkeren.</p>
+                </article>
+            </div>
+        </section>
+
+        
+        <section id="melden">
+            <h2>4. Zelf een storing melden</h2>
+            <p>Ervaar je problemen die hierboven niet staan? Laat het ons weten!</p>
+
+            <form action="#" method="post" class="storings-formulier">
+                <div class="form-groep">
+                    <label for="email">Jouw E-mailadres:</label>
+                    <input type="email" id="email" name="email" placeholder="naam@voorbeeld.nl" required>
+                </div>
+
+                <div class="form-groep">
+                    <label for="dienst">Welke dienst werkt niet?</label>
+                    <select id="dienst" name="dienst">
+                        <option value="login">Login & Authenticatie</option>
+                        <option value="matchmaking">Matchmaking</option>
+                        <option value="voice">Voice Chat</option>
+                        <option value="shop">Item Shop</option>
+                    </select>
+                </div>
+
+                <div class="form-groep">
+                    <label for="omschrijving">Omschrijving van de foutmelding:</label>
+                    <textarea id="omschrijving" name="omschrijving" rows="4" placeholder="Typ hier wat er gebeurt of welke foutcode je ziet..." required></textarea>
+                </div>
+
+                <div class="knoppen-groep">
+                    <button type="submit" class="btn-primary">Verzenden</button>
+                    <button type="reset" class="btn-secondary">Wissen</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+   
+    <footer>
+        <p>&copy; 2026 Mission Control Dashboard - MBO ICT Software Developer</p>
+    </footer>
+
+</body>
+</html>
